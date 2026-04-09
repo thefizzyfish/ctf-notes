@@ -1,9 +1,3 @@
-+++
-title = 'common'
-date = 2024-08-24T16:50:47-04:00
-draft = false
-summary = "Common commands"
-+++
 
 # Common Commands & Techniques
 
